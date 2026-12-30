@@ -23,7 +23,7 @@ jobs:
     steps:
 
       - name: Setup Gradle Repo
-        uses: Oztechan/Global/actions/setup-gradle-repo@bdde13cc63c41a8bc4906e7da4b8fc6ccd5bc1a4 # v1.0.172
+        uses: Oztechan/Global/actions/setup-gradle-repo@aca2276a46be10a0d65b9aacf1c1bb2c37cb50c1 # v1.0.173
 
       - name: Assemble
         run: ./gradlew assemble
@@ -43,7 +43,7 @@ jobs:
     steps:
 
       - name: Setup Gradle Repo
-        uses: Oztechan/Global/actions/setup-gradle-repo@bdde13cc63c41a8bc4906e7da4b8fc6ccd5bc1a4 # v1.0.172
+        uses: Oztechan/Global/actions/setup-gradle-repo@aca2276a46be10a0d65b9aacf1c1bb2c37cb50c1 # v1.0.173
 
       - name: Run Quality Jobs
         run: ./gradlew check koverXmlReport --parallel
@@ -86,6 +86,6 @@ jobs:
       github.event_name == 'pull_request' &&
       github.event.pull_request.user.login == 'renovate[bot]' &&
       !contains(github.head_ref, 'major')
-    uses: Oztechan/Global/.github/workflows/reusable-renovate-approve.yml@bdde13cc63c41a8bc4906e7da4b8fc6ccd5bc1a4 # v1.0.172
+    uses: Oztechan/Global/.github/workflows/reusable-renovate-approve.yml@aca2276a46be10a0d65b9aacf1c1bb2c37cb50c1 # v1.0.173
     secrets:
       PERSONAL_ACCESS_TOKEN: ${{ secrets.PERSONAL_ACCESS_TOKEN }}
