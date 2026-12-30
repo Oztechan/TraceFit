@@ -4,7 +4,7 @@ detekt = "1.23.8"
 kover = "0.9.11"
 jetbrainsCompose = "1.12.2"
 androidGradlePlugin = "9.5.3"
-activityCompose = "1.13.0"
+activityCompose = "1.13.1"
 
 [libraries]
 # COMMON
